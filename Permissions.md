@@ -4,12 +4,12 @@ These permissions are used across MaSuiteTeleports. For detailed usage please ch
 | Permission node  | Description |
 | ------------- | ------------- |
 | masuiteteleports.cooldown.override | Permission to override cooldowns |
-| masuiteteleports.back | [`/back command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-General#back) |
+| masuiteteleports.teleport.back | [`/back command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-General#back) |
 | masuiteteleports.teleport.force.player | [Used in force teleportation commands](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Force-teleportation) |
 | masuiteteleports.teleport.force.coordinates| [Used in force teleportation commands](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Force-teleportation) |
 | masuiteteleports.teleport.force.here| [`/tphere command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Force-teleportation#tphere-player) |
 | masuiteteleports.teleport.force.all| [`/tpall command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Force-teleportation#tpall-player) |
-| masuiteteleports.teleport.toggle| [`/tptoggle command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Force-teleportation#tptoggle) |
+| masuiteteleports.teleport.force.toggle| [`/tptoggle command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Force-teleportation#tptoggle) |
 | masuiteteleports.spawn.teleport| [`/spawn command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Spawn-Commands#spawn-player) |
 | masuiteteleports.spawn.other | [`/spawn command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Spawn-Commands#spawn-player) |
 | masuiteteleports.spawn.set| [`/setspawn command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Spawn-Commands#setspawn-defaultfirst) |
