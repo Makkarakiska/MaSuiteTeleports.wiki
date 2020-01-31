@@ -30,7 +30,7 @@ This is a list of teleportation request commands
 
 ##### `/tpaccept` 
 **Permissions:** 
-* `masuiteteleports.teleport.accept` - permission to accept teleportation requests
+* `masuiteteleports.teleport.request.accept` - permission to accept teleportation requests
 * `masuiteteleports.cooldown.override` - permission to override cooldown
 
 **Description:** Accept incoming teleportation request.
@@ -39,7 +39,7 @@ This is a list of teleportation request commands
 
 ##### `/tpdeny` 
 **Permissions:** 
-* `masuiteteleports.teleport.deny` - permission to deny teleportation requests
+* `masuiteteleports.teleport.request.deny` - permission to deny teleportation requests
 * `masuiteteleports.cooldown.override` - permission to override cooldown
 
 **Description:** Denies incoming teleportation request.
@@ -48,7 +48,7 @@ This is a list of teleportation request commands
 
 ##### `/tpalock <accept/deny/off>` 
 **Permissions:** 
-* `masuiteteleports.teleport.lock` - permission to automatically accept or deny teleportation requests
+* `masuiteteleports.teleport.request.lock` - permission to automatically accept or deny teleportation requests
 * `masuiteteleports.cooldown.override` - permission to override cooldown
  
 **Arguments:**
