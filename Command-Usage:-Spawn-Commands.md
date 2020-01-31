@@ -3,7 +3,6 @@ This is a list of spawn commands
 * Optional arguments are marked with `[argument]`.
 
 ***
-### Spawn commands
 
 ##### `/spawn [player]` 
 **Permissions:** 
