@@ -6,7 +6,7 @@ This is a list of teleportation request commands
 
 ##### `/tpa <player>` 
 **Permissions:** 
-* `masuiteteleports.teleport.request` - permission to send teleportation requests
+* `masuiteteleports.teleport.request.to` - permission to send teleportation requests
 * `masuiteteleports.cooldown.override` - permission to override cooldown
  
 **Arguments:**
