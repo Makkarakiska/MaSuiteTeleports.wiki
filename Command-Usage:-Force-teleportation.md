@@ -65,7 +65,7 @@ This is a list of force teleportation commands
 
 ##### `/tptoggle` 
 **Permissions:** 
-* `masuiteteleports.teleport.toggle` - permission to enable or disable force teleportation
+* `masuiteteleports.teleport.force.toggle` - permission to enable or disable force teleportation
 
 **Description:** Allows player to enable or disable force teleportations.
 
