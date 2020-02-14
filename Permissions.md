@@ -4,6 +4,7 @@ These permissions are used across MaSuiteTeleports. For detailed usage please ch
 | Permission node  | Description |
 | ------------- | ------------- |
 | masuiteteleports.cooldown.override | Permission to override cooldowns |
+| masuiteteleports.warmup.override | Permission to override warmups |
 | masuiteteleports.teleport.back | [`/back command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-General#back) |
 | masuiteteleports.teleport.force.player | [Used in force teleportation commands](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Force-teleportation) |
 | masuiteteleports.teleport.force.coordinates| [Used in force teleportation commands](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Force-teleportation) |
