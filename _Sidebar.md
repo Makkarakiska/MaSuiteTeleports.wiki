@@ -1,4 +1,4 @@
-### Setup
+### Contents
 * [Installation](https://github.com/masagameplay/MaSuiteTeleports/wiki/Installation)
     * [Requirements](https://github.com/masagameplay/MaSuiteTeleports/wiki/Installation#requirements)
     * [Initial Setup](https://github.com/masagameplay/MaSuiteTeleports/wiki/Installation#initial-setup)
