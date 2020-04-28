@@ -8,3 +8,6 @@
     * [Teleportation requests](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Teleportation-requests)
     * [Spawn commands](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Spawn-Commands)
 * [Permissions](https://github.com/masagameplay/MaSuiteTeleports/wiki/Permissions)
+* Configuration
+    * [BungeeCord](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord)
+    * [Spigot](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-Spigot)
