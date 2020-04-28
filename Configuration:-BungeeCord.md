@@ -56,3 +56,25 @@ spawn-on-join: false
 
 ***
 
+
+### `buttons`
+This section is used to build teleportation control buttons.
+* **`enabled`** - are the buttons enabled or not
+* **`buttons`** - button configuration section
+    * **`accept`** - the accept button
+        * **``text`** - text of the button
+        * **``hover`** - text when hovering the button
+    * **`deny`** - the deny button
+        * **``text`** - text of the button
+        * **``hover`** - text when hovering the button
+###### Example
+```YAML
+enabled: true
+buttons:
+  accept:
+    text: " &8[&aAccept&8]"
+    hover: "&9Click to accept"
+  deny:
+    text: " &8[&cDeny&8]"
+    hover: "&9Click to deny"
+```
