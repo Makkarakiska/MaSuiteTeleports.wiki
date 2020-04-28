@@ -39,7 +39,7 @@ spawn-type: server
 ***
 
 ### `enable-first-spawn`
-This value (true/false) is used to determine if player should be teleported to first spawn point when they join.
+This value (true/false) is used to determine if player should be teleported to first spawn point when they join firs time to the network.
 ###### Example
 ```YAML
 enable-first-spawn: false
