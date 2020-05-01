@@ -10,10 +10,10 @@ These files are used to configure MaSuiteTeleports.
 
 # Index
 ### `settings.yml`
-* [`keep-request-alive`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord#enable-per-warp-permission)
-* [`spawn-type`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord#enable-per-warp-permission)
-* [`enable-first-spawn`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord#enable-per-warp-permission)
-* [`spawn-on-join`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord#enable-per-warp-permission)
+* [`keep-request-alive`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord#keep-request-alive)
+* [`spawn-type`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord#spawn-type)
+* [`enable-first-spawn`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord#enable-first-spawn)
+* [`spawn-on-join`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord#spawn-on-join)
 ### `buttons.yml`
 * [`enabled`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord#enabled)
 * [`buttons`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord#buttons)
