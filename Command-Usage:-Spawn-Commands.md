@@ -7,7 +7,7 @@ This is a list of spawn commands
 ##### `/spawn [player]` 
 **Permissions:** 
 * `masuiteteleports.spawn.teleport` - permission to teleport to spawn
-* `masuiteteleports.spawn.other` - permission to teleport other players to spawn
+* `masuiteteleports.spawn.teleport.other` - permission to teleport other players to spawn
 * `masuiteteleports.cooldown.override` - permission to override cooldown
  
 **Arguments:**
