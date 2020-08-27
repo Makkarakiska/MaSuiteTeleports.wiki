@@ -12,7 +12,7 @@ These permissions are used across MaSuiteTeleports. For detailed usage please ch
 | masuiteteleports.teleport.force.all| [`/tpall command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Force-teleportation#tpall-player) |
 | masuiteteleports.teleport.force.toggle| [`/tptoggle command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Force-teleportation#tptoggle) |
 | masuiteteleports.spawn.teleport| [`/spawn command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Spawn-Commands#spawn-player) |
-| masuiteteleports.spawn.other | [`/spawn command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Spawn-Commands#spawn-player) |
+| masuiteteleports.spawn.teleport.other | [`/spawn command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Spawn-Commands#spawn-player) |
 | masuiteteleports.spawn.set| [`/setspawn command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Spawn-Commands#setspawn-defaultfirst) |
 | masuiteteleports.spawn.delete | [`/delspawn command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Spawn-Commands#delspawn-defaultfirst) |
 | masuiteteleports.teleport.request.to | [`/tpa command`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Command-Usage:-Teleportation-requests#tpa-player) |
